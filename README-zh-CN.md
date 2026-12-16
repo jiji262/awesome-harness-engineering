@@ -517,6 +517,9 @@
 - [daytonaio/daytona](https://github.com/daytonaio/daytona) — **71,303 星**
   提供持久化 workspace 与沙箱基础设施，适合长任务或有状态 agent 运行。
 
+- [TestMu Embody](https://www.testmuai.com/embody/) — **托管服务**
+  托管式智能体沙箱：通过一个 MCP 服务器按分钟租用真实机器（带 Xcode 的 macOS、iOS 模拟器、Linux 桌面、Android 模拟器、真实 Android 手机和 iPhone），适合需要驱动设备或桌面而不只是代码容器的 harness。
+
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) — **27,372 星**
   用 YAML 和断言配置做 LLM / agent 回归测试，接入 CI 很方便。
 

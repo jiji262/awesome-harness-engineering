@@ -519,6 +519,9 @@ Last researched: 2026-11-18 (Asia/Shanghai).
 - [daytonaio/daytona](https://github.com/daytonaio/daytona) — **71,303 stars**
   Persistent workspace and sandbox infrastructure for longer-running or stateful agent tasks.
 
+- [TestMu Embody](https://www.testmuai.com/embody/) — **hosted service**
+  Hosted agent sandbox where agents lease real machines over one MCP server (macOS with Xcode, iOS Simulator, Linux desktop, Android emulator, real Android phones and iPhones), useful when the harness has to drive a device or desktop rather than a code container.
+
 - [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) — **27,372 stars**
   Practical LLM and agent regression testing with YAML configs, assertions, and CI integration.
 
