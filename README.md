@@ -331,6 +331,9 @@ Last researched: 2026-11-18 (Asia/Shanghai).
 - [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) — **39,786 stars**
   A browser automation MCP server that shows how GUI/web tooling can be exposed safely to agents.
 
+- [flatlogic/cadground](https://github.com/flatlogic/cadground) — **138 stars** (2026-12-17)
+  A 3D agent harness where agents move a virtual camera, inspect screenshots, measure source geometry and edit CAD, then compare the result with the scan.
+
 ### Harness / Platform Engineering
 
 - [harness/harness](https://github.com/harness/harness) — **38,931 stars**
