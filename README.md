@@ -534,6 +534,9 @@ Last researched: 2026-11-18 (Asia/Shanghai).
 - [FailproofAI/failproofai](https://github.com/FailproofAI/failproofai) — **9,547 stars**
   Runtime observability and policy enforcement layer for capturing and guarding agent harness executions.
 
+- [neomundi-io/neomundi-python-sdk](https://github.com/neomundi-io/neomundi-python-sdk) — **0 stars**
+  Python SDK for instrumenting model and agent calls and collecting structured runtime measurements. Hosted measurement requires an API key.
+
 ## 4) Security, Evals & Related Lists
 
 ### Security & Permissions
